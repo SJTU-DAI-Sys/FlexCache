@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/figures/flexcache-wordmark-retro.png" width="640" alt="FlexCache wordmark with a red and black partitioned F">
+</p>
+
 <h1 align="center">FlexCache: Agent-aware Prefix Cache Management for LLM Serving</h1>
 
 <p align="center">
