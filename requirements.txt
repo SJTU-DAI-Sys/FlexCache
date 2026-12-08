@@ -1,0 +1,13 @@
+# Runtime environment for FlexCache on vLLM 0.34.0 (CUDA 13.0 / PyTorch 2.14.0)
+vllm==0.34.0
+torch==2.14.0
+numpy==2.3.5
+tokenizers==0.23.3
+regex==2026.9.29
+lightgbm==4.7.0
+scikit-learn==1.9.1
+threadpoolctl==3.7.0
+sortedcontainers>=2.4.0
+sentence-transformers>=3.0.0
+matplotlib>=3.8.0
+pytest>=8.0.0

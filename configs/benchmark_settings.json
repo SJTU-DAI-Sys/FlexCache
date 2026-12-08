@@ -1,0 +1,9 @@
+{
+  "kv_cache_memory_bytes_per_gpu": 10737418240,
+  "max_num_batched_tokens": 4096,
+  "max_num_seqs": 16,
+  "enforce_eager": false,
+  "async_scheduling": false,
+  "prefix_cache_retention_interval": 4096,
+  "gpu_memory_utilization": 0.8
+}

@@ -1,0 +1,50 @@
+FlexCache
+Copyright 2026 FlexCache Authors
+
+DeepSeek-V4-Flash tokenizer
+  tokenizer.json and tokenizer_config.json in flexkv_vllm/classifier_assets/vendor/
+  come from DeepSeek-V4-Flash, copyright (c) 2023 DeepSeek. The MIT License
+  is included alongside them in LICENSE.deepseek.
+  https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/tree/fd53f944496234770ba80e15004f9b6d269a71f5
+
+vLLM chat encoder
+  flexkv_vllm/classifier_assets/vendor/deepseek_v4_encoding.py is copyright
+  contributors to the vLLM project and distributed under the Apache License 2.0.
+  https://github.com/vllm-project/vllm/blob/4d51588e2381018348f1022dfa3a7698899805b7/vllm/tokenizers/deepseek_v4_encoding.py
+
+T-LRU
+  The vLLM reference implementation in baselines/tlru/vendor/vllm/ is
+  distributed under the Apache License 2.0 included in that directory.
+  https://github.com/vllm-project/vllm/commit/5e50139cf46560f8dcbf6d11701a1a05905c765a
+
+UniCache
+  The reference implementation in baselines/unicache/vendor/UniCache/ is
+  distributed under the Apache License 2.0 included in that directory.
+  Bei Ouyang, Yifan Qiao and Jiarong Xing, "UniCache: Unifying Prefix Cache
+  Eviction for Heterogeneous LLM Serving Workloads" (2026).
+  https://github.com/xsyslab/UniCache/tree/bc51340e3d8a623ecdfc6372ed8b64ec978f1b15
+
+Learned Prefix Caching (LPC)
+  The source files and lmsys-chat-1m_epoch11_metric_0_5797.pt checkpoint in
+  baselines/lpc/vendor/LPC/vllm/ come from the upstream vllm/ directory.
+  Its Apache License 2.0 is included in baselines/lpc/vendor/LPC/vllm/LICENSE.
+  Dongsheng Yang, Austin Li, Kai Li and Wyatt Lloyd, "Learned Prefix Caching
+  for Efficient LLM Inference" (NeurIPS 2025).
+  https://github.com/yangdsh/LPC/tree/3e750fa07e76344f9d6614a1cd01e2107f746e93/vllm
+
+Historical test fixture
+  An earlier version of tests/fixtures/frontend_verified_hermes.json used
+  record 92c2216d-471b-4b98-aa93-f2d9c19799d7 from the func-calling-singleturn
+  subset of Hermes Function-Calling V1 by NousResearch (Apache License 2.0).
+  The fixture used the system and user messages verbatim, formatted the tool
+  schema for a chat request, omitted the assistant reply and added serving parameters.
+  https://huggingface.co/datasets/NousResearch/hermes-function-calling-v1/tree/dae3e1d28cfbcf4b915c04ea1e072030529b4bda
+
+  The textbook passage inside that user message is excerpted from chapter 2
+  of "A Cool Brisk Walk Through Discrete Mathematics", copyright Stephen Davies.
+  The excerpt retains the dataset's plain-text formatting and is distributed
+  under the book's Creative Commons Attribution-ShareAlike 4.0 International license.
+  This attribution concerns the historical fixture. The current single-tool
+  fixture is an original example written for this repository.
+  https://scholar.umw.edu/computer_science/1/
+  https://creativecommons.org/licenses/by-sa/4.0/

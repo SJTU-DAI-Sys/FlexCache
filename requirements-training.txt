@@ -1,0 +1,10 @@
+# Standalone CPU/GPU training environment for the 8-dim request classifier
+torch>=2.5.0
+numpy>=2.3.0
+tokenizers>=0.23.0
+regex>=2026.0
+lightgbm>=4.5.0
+scikit-learn>=1.6.0
+threadpoolctl>=3.5.0
+matplotlib>=3.8.0
+pytest>=8.0.0

@@ -1,0 +1,62 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+.venv-training/
+venv/
+env/
+envs/
+
+# Local caches, logs, and runtime outputs
+.cache/
+logs/
+outputs/
+results/
+runs/
+*.log
+*.lock
+*.tmp
+.slo*tmp/
+.tmp_*/
+torchinductor_*/
+
+# Large datasets, traces, and external model weights
+data/
+datasets/
+/workloads/
+models/
+baselines/lpc/models/
+*.jsonl
+!benchmarks/fixtures/smoke.jsonl
+*.jsonl.gz
+*.npz
+*.parquet
+*.safetensors
+*.bin
+
+# Keep small checked-in fixtures & pretrained 8-dim classifier weights
+!tests/fixtures/*.json
+!weights/request_classifier.pt
+!weights/request_classifier.json
+!baselines/lpc/vendor/LPC/vllm/benchmarks/checkpoints_lmsys-chat-1m_20/lmsys-chat-1m_epoch11_metric_0_5797.pt
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Local credentials
+.env
+.env.*
+!.env.example

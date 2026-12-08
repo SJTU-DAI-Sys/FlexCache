@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="20" viewBox="0 0 148 20" role="img" aria-labelledby="title">
+  <title id="title">Contributions: welcome</title>
+  <defs>
+    <clipPath id="edges"><rect width="148" height="20" rx="3" /></clipPath>
+    <linearGradient id="gloss" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".09" /><stop offset="1" stop-opacity=".08" /></linearGradient>
+  </defs>
+  <g clip-path="url(#edges)">
+    <rect width="87" height="20" fill="#505050" />
+    <rect x="87" width="61" height="20" fill="#35832b" />
+    <rect width="148" height="20" fill="url(#gloss)" />
+  </g>
+  <g text-anchor="middle" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11">
+    <text x="43.5" y="14" fill="#fff">Contributions</text>
+    <text x="117.5" y="14" fill="#fff">welcome</text>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+{
+  "model": "test",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Read the greenhouse log and call record_valves with the names of valves that remained open at the end of the shift."
+    },
+    {
+      "role": "user",
+      "content": "At dawn, Robin opened Alder and Birch to water the seedlings.\nAt noon, Birch was closed and Cedar was opened.\nAt dusk, Alder was still open and Cedar was closed. Birch stayed closed."
+    }
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "description": "Record the valves left open.",
+        "name": "record_valves",
+        "parameters": {
+          "properties": {
+            "open_valves": {
+              "items": {"type": "string"},
+              "type": "array"
+            }
+          },
+          "required": ["open_valves"],
+          "type": "object"
+        }
+      }
+    }
+  ],
+  "chat_template_kwargs": {"thinking": false},
+  "reasoning_effort": "none",
+  "stream": true,
+  "max_tokens": 16
+}

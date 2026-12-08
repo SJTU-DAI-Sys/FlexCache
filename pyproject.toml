@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flexcache-vllm"
+version = "0.1.0"
+description = "FlexCache: Dynamic KV Cache Partitioning and Online Request Classification for Mixed Agentic & Ordinary LLM Serving on vLLM"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+keywords = ["llm", "kv-cache", "vllm", "agent", "prefix-caching", "serving"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "numpy>=2.0",
+    "torch>=2.5",
+    "tokenizers>=0.20",
+    "regex>=2024.0",
+]
+
+[project.optional-dependencies]
+serving = [
+    "vllm==0.34.0",
+]
+classifier = [
+    "lightgbm>=4.0",
+    "scikit-learn>=1.5",
+    "matplotlib>=3.8",
+]
+baselines = [
+    "sortedcontainers>=2.4",
+    "sentence-transformers>=3.0",
+]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[project.scripts]
+flexcache-serve = "flexkv_vllm.launch:main"
+
+[tool.setuptools]
+packages = [
+    "flexkv_vllm",
+    "flexkv_vllm.classifier_assets",
+    "flexkv_vllm.classifier_assets.vendor",
+    "flexkv_vllm.configs",
+    "flexkv_vllm.weights",
+]
+
+[tool.setuptools.package-dir]
+"" = "src"
+"flexkv_vllm.configs" = "configs"
+"flexkv_vllm.weights" = "weights"
+
+[tool.setuptools.package-data]
+"flexkv_vllm.classifier_assets.vendor" = ["*.json", "LICENSE.deepseek"]
+"flexkv_vllm.configs" = ["flexcache.json"]
+"flexkv_vllm.weights" = ["request_classifier.pt", "request_classifier.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"

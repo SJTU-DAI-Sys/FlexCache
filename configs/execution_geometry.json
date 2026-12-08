@@ -1,0 +1,18 @@
+{
+  "schema": "flexcache.execution_geometry.v2",
+  "actual_common_execution_geometry": {
+    "model_path": "deepseek-ai/DeepSeek-V4-Flash",
+    "kv_cache_bytes_per_gpu": 10737418240,
+    "tensor_parallel_size": 8,
+    "max_inflight": 16,
+    "max_inflight_per_session": 1,
+    "max_num_batched_tokens": 4096,
+    "max_num_seqs": 16,
+    "max_model_len": 131072,
+    "retention_interval_tokens": 4096,
+    "generation_tokens": 16,
+    "enforce_eager": false,
+    "async_scheduling": false,
+    "replay_mode": "phase_gated_closed_loop"
+  }
+}

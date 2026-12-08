@@ -1,0 +1,17 @@
+{
+  "mode": "efficiency_partition",
+  "eviction_policy": "lru",
+  "history_enabled": false,
+  "classifier_mode": "mlp",
+  "audit_events": true,
+  "capacity_feedback": "confirmed_efficiency",
+  "capacity_initial_agent_ratio": 0.5,
+  "capacity_adjustment_enabled": true,
+  "idle_lending": true,
+  "minimum_ratios": {
+    "agent": 0.2,
+    "request": 0.2
+  },
+  "max_transfer": 0.1,
+  "classifier_checkpoint": "../weights/request_classifier.pt"
+}
